@@ -1,0 +1,2 @@
+# PracticePlaywrightTest
+PlaywrightTest+AIを利用したテストを練習するためのリポジトリです
